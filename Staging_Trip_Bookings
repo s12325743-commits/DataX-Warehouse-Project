@@ -1,0 +1,20 @@
+CREATE TABLE Staging_Trip_Bookings (
+   Date_Booking TEXT,
+   Time_Booking TEXT,
+   Booking_ID  TEXT,
+   Booking_Status TEXT,
+   Customer_ID TEXT,
+   Vehicle_Type TEXT,
+   Pickup_Location TEXT,
+   Drop_Location TEXT,
+   Cancelled_by_Customer TEXT,
+   Reason_Customer TEXT,
+   Cancelled_by_Driver TEXT,
+   Reason_Driver TEXT ,
+   Booking_Value TEXT,
+   Ride_Distance TEXT,
+   Driver_Ratings TEXT,
+   Customer_Ratings TEXT,
+   Payment_Method TEXT
+   
+);
